@@ -1,16 +1,20 @@
-## Hi there 👋
+# Kabir Athwal
 
-<!--
-**kabirathwal/kabirathwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT and cybersecurity, with hands-on projects across Kubernetes security, IT service management, and full-stack development.
 
-Here are some ideas to get you started:
+## Certifications
+- CompTIA Security+ (2026)
+- ISC2 Certified in Cybersecurity (CC) (2023)
+- Atlassian Jira Essentials (2026)
+- Atlassian Rovo Fundamentals (2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+- [k8s-ai-security-lab](https://github.com/kabirathwal/k8s-ai-security-lab): attacked a misconfigured LLM service on Kubernetes (stolen service-account token, cross-namespace secret read), then hardened it with least-privilege RBAC, NetworkPolicies, and Trivy scanning.
+- [atlassian-admin-lab](https://github.com/kabirathwal/atlassian-admin-lab): Jira and Jira Service Management admin for a simulated 40-person clinic: workflows, permission schemes, SLAs, automation, and incident/problem/change with an Assets CMDB.
+- [Job-Tracker-app](https://github.com/kabirathwal/Job-Tracker-app): full-stack Next.js + Supabase app with Google OAuth, Row Level Security on every table, and CI on GitHub Actions.
+
+## Education
+- B.S. Computer Science, UC Davis
+- Cybersecurity Boot Camp, UC Berkeley Extension (Certificate of Completion)
+
+[LinkedIn](https://www.linkedin.com/in/kabirathwal)

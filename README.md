@@ -11,7 +11,7 @@ IT and cybersecurity, with hands-on projects across Kubernetes security, IT serv
 ## Featured work
 - [k8s-ai-security-lab](https://github.com/kabirathwal/k8s-ai-security-lab): attacked a misconfigured LLM service on Kubernetes (stolen service-account token, cross-namespace secret read), then hardened it with least-privilege RBAC, NetworkPolicies, and Trivy scanning.
 - [atlassian-admin-lab](https://github.com/kabirathwal/atlassian-admin-lab): Jira and Jira Service Management admin for a simulated 40-person clinic: workflows, permission schemes, SLAs, automation, and incident/problem/change with an Assets CMDB.
-- [Job-Tracker-app](https://github.com/kabirathwal/Job-Tracker-app): full-stack Next.js + Supabase app with Google OAuth, Row Level Security on every table, and CI on GitHub Actions.
+- [Job-Tracker-app](https://github.com/kabirathwal/Job-Tracker-app): full-stack Next.js + Supabase app with Google OAuth, Row Level Security on every table, security headers, and CI on GitHub Actions that blocks merges on failed audits or builds. [Live demo](https://job-tracker-app-azure-delta.vercel.app/login)
 
 ## Education
 - B.S. Computer Science, UC Davis

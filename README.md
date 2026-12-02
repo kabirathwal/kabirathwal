@@ -5,7 +5,7 @@ IT and cybersecurity, with hands-on projects across Kubernetes security, IT serv
 ## Certifications
 - CompTIA Security+ (2026)
 - ISC2 Certified in Cybersecurity (CC) (2023)
-- Atlassian Jira Essentials (2026)
+- Atlassian ACA-900 Jira Essentials (2026)
 - Atlassian Rovo Fundamentals certificate (2026)
 
 ## Featured work
